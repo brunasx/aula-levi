@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2> Olá, mundo!</h2>
+    <p>Minha primeira página web</p>
+    <a href="https://www.senac.br" target="_blank"></a>
+    <div>
+<a href="https://www.senac.br" target="_blank">
+    <img src="/imagem eu quero fala.jpg" alt="EU QUERO FALAR!!" width="100">
+</a>
+    
+    <button onclick="ocultar()">ocultar</button>
+    <button onclick="mostrar()">mostrar</button>
+
+    <div id="meuBloco" style="display:none">
+        <p> juroooooooh</p>
+    </div>
+<ul>
+    <li>Primeiro tópico na lista não ordenada</li>
+    <li>Segundo tópico na lista não ordenada</li>
+</ul>
+
+<ol>
+    <li>Primeiro passo na lista ordenada</li>
+    <li>Segundo passo na lista ordenada</li>
+</ol>
+
+</body>
+    <script>
+        function ocultar(){ 
+            
+           const bloco = document.getElementById('meuBloco');
+           bloco.style.display = 'none';
+        }
+        function mostrar(){ 
+            
+           const bloco = document.getElementById('meuBloco');
+           bloco.style.display = 'block';
+        }
+    </script>
+</html> 
